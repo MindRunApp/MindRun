@@ -1,11 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f6f2"><title>MindRun — Offline goals, habits &amp; deep focus</title>
 <meta name="description" content="MindRun is an offline-first Android planner for goals, habits, focus sessions and journaling. Requests no internet permission.">
 <meta property="og:title" content="MindRun — Offline goals, habits &amp; deep focus"><meta property="og:description" content="A local-first personal planner for Android. No accounts, ads, or trackers."><meta property="og:image" content="https://mindrunapp.github.io/MindRun/assets/logo.png"><meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="stylesheet" href="styles.css?v=2">
+<script>
+try {
+  const savedTheme = localStorage.getItem("mindrun-theme");
+  document.documentElement.dataset.theme = savedTheme === "dark" ? "dark" : "light";
+} catch {
+  document.documentElement.dataset.theme = "light";
+}
+</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,7 +43,7 @@ macOS
 shasum -a 256 MindRun-v1.0.apk
 
 Linux
-sha256sum MindRun-v1.0.apk</pre></details><p>To check for future releases, add <a href="https://github.com/MindRunApp/MindRun"><code>MindRunApp/MindRun</code></a> in Obtainium using <b>Add App → App Source URL</b>.</p><p class="install">Android may show a standard prompt when installing an APK obtained outside an app store. You can verify the checksum and review app permissions after installation.</p></article></div></section>
+sha256sum MindRun-v1.0.apk</pre></details><p>Optional: if you use the third-party Obtainium app for APK updates, add <a href="https://github.com/MindRunApp/MindRun"><code>MindRunApp/MindRun</code></a> under <strong>Add App → App Source URL</strong>.</p><p class="install">Android may show a standard prompt when installing an APK obtained outside an app store. You can verify the checksum and review app permissions after installation.</p></article></div></section>
 <section class="section prompt-area" id="ai-prompt"><div class="wrap prompt-grid"><div><p class="kicker">Start with a plan</p><h2>Draft your first steps.</h2><p>Want AI to build your starter Milestones and Daily Tasks for you? Copy this prompt into your preferred AI assistant with your goals, save the output as a .json file, and import it in <b>Settings → Privacy &amp; Data → Import Backup</b>.</p><a href="ai-plan-prompt.md">Read the prompt and JSON schema ↗</a></div><details class="prompt"><summary>Open the complete prompt</summary><div class="prompt-tools"><button class="button" id="copy-prompt">Copy prompt</button><span id="copy-status" role="status" aria-live="polite"></span></div><pre id="prompt-content">Loading prompt…</pre></details></div></section>
 <section class="section wrap" id="faq"><p class="kicker">A few useful answers</p><h2>Frequently asked.</h2><div class="faqs"><details><summary>Why isn’t it on an app store yet?</summary><p>This is an indie direct release first, with a simple APK download and support for release tracking through Obtainium.</p></details><details><summary>How can I check that it works offline?</summary><p>Open Android App Info → Permissions and confirm that no internet permission is requested. You can also verify the downloaded file’s SHA-256 checksum.</p></details><details><summary>How do I back up or transfer my data?</summary><p>Export a full .zip backup from Settings → Privacy &amp; Data. A standalone .json import does not include profile photos.</p></details><details><summary>How will updates like v1.1 work?</summary><p>Newer releases signed with the same key can be installed over v1.0, or tracked through Obtainium. Export a .zip backup before updating.</p></details></div></section>
 <section class="closing wrap"><h2>Make your next step a little clearer.</h2><a class="button primary" href="https://github.com/MindRunApp/MindRun/releases/latest">Download MindRun v1.0 ↗</a></section>

@@ -10,7 +10,7 @@ MindRun brings milestones, daily tasks, a focus timer and a private journal toge
 ## Download
 
 - **Stable v1.0:** [Latest release](https://github.com/MindRunApp/MindRun/releases/latest)
-- **Automatic release checks:** paste https://github.com/MindRunApp/MindRun into Obtainium using **Add App → App Source URL**.
+- **Optional:** if you use the third-party Obtainium app for APK updates, add https://github.com/MindRunApp/MindRun under **Add App → App Source URL**.
 - **Install note:** Android may show a standard prompt when installing an APK obtained outside an app store. Verify the checksum and review permissions after installation.
 
 ## Screenshots

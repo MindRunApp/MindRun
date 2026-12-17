@@ -1,7 +1,15 @@
 (() => {
-  const body=document.body, theme=document.querySelector(".theme"), saved=localStorage.getItem("mindrun-theme");
-  if(saved==="dark"||(!saved&&matchMedia("(prefers-color-scheme: dark)").matches)) body.classList.add("dark");
-  theme.addEventListener("click",()=>{body.classList.toggle("dark");const dark=body.classList.contains("dark");localStorage.setItem("mindrun-theme",dark?"dark":"light");theme.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");});
+  const root=document.documentElement, theme=document.querySelector(".theme");
+  let saved=null;
+  try { saved=localStorage.getItem("mindrun-theme"); } catch {}
+  root.dataset.theme=saved==="dark"?"dark":"light";
+  theme.setAttribute("aria-label",root.dataset.theme==="dark"?"Switch to light theme":"Switch to dark theme");
+  theme.addEventListener("click",()=>{
+    const next=root.dataset.theme==="dark"?"light":"dark";
+    root.dataset.theme=next;
+    try { localStorage.setItem("mindrun-theme",next); } catch {}
+    theme.setAttribute("aria-label",next==="dark"?"Switch to light theme":"Switch to dark theme");
+  });
   const buttons=[...document.querySelectorAll(".shot")], dialog=document.querySelector("#lightbox"), zoom=document.querySelector("#zoom-img"), cap=document.querySelector("#zoom-cap");let current=0;
   function show(i){current=(i+buttons.length)%buttons.length;const im=buttons[current].querySelector("img");zoom.src=im.src;zoom.alt=im.alt;cap.textContent=buttons[current].closest("figure").querySelector("figcaption").innerText;}
   buttons.forEach((b,i)=>b.addEventListener("click",()=>{show(i);dialog.showModal();}));
