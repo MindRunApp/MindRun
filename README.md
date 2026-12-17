@@ -36,6 +36,7 @@ Some preview images show upcoming v1.1 additions, including the Daily Routine la
 - MindRun requests no INTERNET permission. Confirm this under Android App Info → Permissions.
 - No accounts, ads or analytics.
 - Automatic cloud backup is disabled (allowBackup="false"). Data stays on your device unless you manually export it.
+- **Development transparency:** AI tools assisted with coding and copy during development, but the app itself runs 100% offline with zero built-in AI services, zero cloud connections, and no internet permission.
 - This binary-only repository contains compiled APK releases, documentation and issue tracking; it has no app source.
 
 ## Verify the APK
