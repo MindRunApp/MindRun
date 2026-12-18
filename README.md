@@ -2,7 +2,7 @@
   <img src="assets/logo.png" alt="MindRun logo" width="112">
   <h1>MindRun</h1>
   <p><strong>Offline goals, habits &amp; deep focus.</strong><br>A lightweight, offline-first personal planner for Android.</p>
-  <p><a href="https://mindrun.pages.dev/">Full standalone website</a> · <a href="https://mindrunapp.github.io/MindRun/">GitHub Pages landing page</a> · <a href="https://github.com/MindRunApp/MindRun/releases/latest">Download v1.0 APK</a></p>
+  <p><a href="https://mindrun.pages.dev/">Full standalone website</a> · <a href="https://mindrunapp.github.io/MindRun/">GitHub Pages landing page</a> · <a href="https://tally.so/r/OQzeA7">Quick feedback form</a> · <a href="https://github.com/MindRunApp/MindRun/issues/new/choose">GitHub issues</a> · <a href="https://github.com/MindRunApp/MindRun/releases/latest">Download v1.0 APK</a></p>
 </div>
 
 MindRun brings milestones, daily tasks, a focus timer and a private journal together in one local-first app. It requests no internet permission and needs no account.
@@ -57,6 +57,10 @@ sha256sum MindRun-v1.0.apk       # Linux
 ## AI starter plan
 
 Use the [MindRun AI Plan Generator prompt](ai-plan-prompt.md) to draft milestones and daily tasks. Export a .zip backup before importing; importing replaces current data, and standalone .json plans do not include profile photos.
+
+## Feedback
+
+Use the [quick feedback form](https://tally.so/r/OQzeA7) for a short note, or [open a GitHub issue](https://github.com/MindRunApp/MindRun/issues/new/choose) to report a problem or suggest a feature.
 
 ## Issues
 
