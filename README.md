@@ -2,7 +2,7 @@
   <img src="assets/logo.png" alt="MindRun logo" width="112">
   <h1>MindRun</h1>
   <p><strong>Offline goals, habits &amp; deep focus.</strong><br>A lightweight, offline-first personal planner for Android.</p>
-  <p><a href="https://github.com/MindRunApp/MindRun/releases/latest">Download v1.0 APK</a> · <a href="https://mindrunapp.github.io/MindRun/">Landing page</a></p>
+  <p><a href="https://mindrun.pages.dev/">Full standalone website</a> · <a href="https://mindrunapp.github.io/MindRun/">GitHub Pages landing page</a> · <a href="https://github.com/MindRunApp/MindRun/releases/latest">Download v1.0 APK</a></p>
 </div>
 
 MindRun brings milestones, daily tasks, a focus timer and a private journal together in one local-first app. It requests no internet permission and needs no account.
