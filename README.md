@@ -2,14 +2,14 @@
   <img src="assets/logo.png" alt="MindRun logo" width="112">
   <h1>MindRun</h1>
   <p><strong>Offline goals, habits &amp; deep focus.</strong><br>A lightweight, offline-first personal planner for Android.</p>
-  <p><a href="https://mindrunapp.github.io/MindRun/">Landing page</a> · <a href="https://mindrun.pages.dev/">Full website</a> · <a href="https://x.com/themindrunapp">X</a> · <a href="https://github.com/MindRunApp/MindRun/releases/latest">Download v1.0 APK</a></p>
+  <p><a href="https://mindrunapp.github.io/MindRun/">Landing page</a> · <a href="https://mindrun.pages.dev/">Full website</a> · <a href="https://x.com/themindrunapp">X</a> · <a href="https://mindrun.pages.dev/downloads/MindRun-v1.1.apk">Download v1.1 APK</a></p>
 </div>
 
 MindRun brings milestones, daily tasks, a focus timer and a private journal together in one local-first app. It requests no internet permission and needs no account.
 
 ## Download
 
-- **Stable v1.0:** [Latest release](https://github.com/MindRunApp/MindRun/releases/latest)
+- **Stable v1.1:** [Download APK](https://mindrun.pages.dev/downloads/MindRun-v1.1.apk) · [GitHub releases](https://github.com/MindRunApp/MindRun/releases)
 - **Optional:** if you use the third-party Obtainium app for APK updates, add https://github.com/MindRunApp/MindRun under **Add App → App Source URL**.
 - **Install note:** Android may show a standard prompt when installing an APK obtained outside an app store. Verify the checksum and review permissions after installation.
 
@@ -19,9 +19,13 @@ MindRun brings milestones, daily tasks, a focus timer and a private journal toge
 |---|---|---|---|---|
 | ![Milestones and progress](assets/mockups/shot-01-milestones.jpeg) | ![Daily tasks preview](assets/mockups/shot-02-daily-routine-preview.jpeg) | ![Unwind journal](assets/mockups/shot-03-unwind-journal.jpeg) | ![Focus timer](assets/mockups/shot-04-focus-timer.jpeg) | ![Profile preview](assets/mockups/shot-05-profile-preview.jpeg) |
 
-Some preview images show upcoming v1.1 additions, including the Daily Routine label and profile banner. v1.0 uses the Daily Tasks label and the feature list below describes this stable release.
+Some preview images show the Daily Routine label and profile banner introduced in v1.1.
 
-## Features in v1.0
+## What’s new in v1.1
+
+See the [release notes](RELEASE_NOTES.md) for grid layouts, priorities, streaks, task improvements, and fixes.
+
+## Features
 
 - **Milestones & sub-milestones:** sequence steps, filter categories and track visual progress.
 - **Daily tasks & streaks:** daily check-ins, streak tracking and Home Screen widgets.
@@ -41,17 +45,17 @@ Some preview images show upcoming v1.1 additions, including the Daily Routine la
 
 ## Verify the APK
 
-File: MindRun-v1.0.apk  
-Size: **3,044,550 bytes (3.04 MB)**  
-SHA-256: **981F6C20EB7A23A7D976131EBA68EE867A8F758DFF48E3D54EB3148497450091**
+- File: MindRun-v1.1.apk
+- Size: **3,258,717 bytes (3.11 MB)**
+- SHA-256: **F066F97E3825EFE79BD949021BB7EC0D63421D6CF73DFEC11CB18FA9572EB162**
 
 ~~~powershell
-Get-FileHash MindRun-v1.0.apk -Algorithm SHA256
+Get-FileHash MindRun-v1.1.apk -Algorithm SHA256
 ~~~
 
 ~~~sh
-shasum -a 256 MindRun-v1.0.apk   # macOS
-sha256sum MindRun-v1.0.apk       # Linux
+shasum -a 256 MindRun-v1.1.apk   # macOS
+sha256sum MindRun-v1.1.apk       # Linux
 ~~~
 
 ## AI starter plan
